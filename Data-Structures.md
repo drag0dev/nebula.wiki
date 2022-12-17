@@ -15,7 +15,7 @@ The functions are seeded by seeds saved in `bf-seeds.txt`, if this file is missi
 ***
 
 The size `m` of the bit array is determined using the formula:
-$$\Huge{m = \left \lfloor {\frac{n\ln{p}}{(\ln{2})^2}\}\right \rceil}$$
+$$\Huge{m = -\left \lfloor {\frac{n\ln{p}}{(\ln{2})^2}\}\right \rceil}$$
  The number of hash functions `k` is determined using the formula:
 $$\Huge{k = \left \lfloor {\frac{m}{n}\\ln{2}}\right \rceil}$$
 where `n` is the number of expected elements, and `p` is the acceptable false-positive probability
