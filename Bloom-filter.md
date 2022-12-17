@@ -35,15 +35,15 @@ utils
 ## functions
 
 ### new
-`pub fn new(item_count: u64, fp_prob: f64) -> Self`
+`pub fn new(item_count: u64, fp_prob: f64) -> Self`<br>
 Creates and returns an instance of the BloomFilter struct.<br>
 `item_count` the expected number of elements  <br>
 `fp_prob` the acceptable false-positive probability
 
 ### add
-`pub fn add(&mut self, item: &str) -> Result<()>`
+`pub fn add(&mut self, item: &str) -> Result<()>`<br>
 Takes an item, hashes it, writes `1` to the corresponding location in the bit array and returns a `Result` enum.
 
 ### check
-`pub fn check(&self, item: &str) -> Result<bool>`
+`pub fn check(&self, item: &str) -> Result<bool>`<br>
 Takes an item, hashes it, checks if the corresponding bit is a `1` and returns a `bool` wrapped in a `Result`
