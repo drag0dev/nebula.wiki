@@ -20,6 +20,8 @@ Animation of what the formula is actually doing:
 * The return value, `c`, is calculated by finding the most significant bit that is set to `1`, then a `1` is shifted into the spot left of that bit. In the case where `n` is a power of 2, to avoid branching, the `1` is shifted one time less, resulting in the same number as `n`.
 * The calculation can be described using the formulae:
 
+$$\large{\text{$l$ - the number of leading zeros in the binary representation of $n$}}$$
+
 $$\Huge{p =
 \begin{cases}
 1,  & \text{if $n$ is a power of 2} \\
@@ -28,10 +30,6 @@ $$\Huge{p =
 <a/>
 
 $$\Huge{c = 1 << (64 - l - p)}$$
-
-
-where `l` is the number of leading zeros in the binary representation of `n` and `c` is the return value
-
 
 ### load_seeds
 `pub fn load_seeds(filename: &str) -> Option<Vec<u32>>`
