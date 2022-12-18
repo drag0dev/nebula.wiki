@@ -16,7 +16,7 @@ Animation of what the formula is actually doing:
 
 ### closest_pow
 `pub fn closest_pow(n: u64) -> u64`
-* Takes a number `n`, does some bit twiddling, and returns the closest power of 2 to `n` as a `u64`.
+* Takes a number `n`, does some bit twiddling, and returns `c`, the closest power of 2 to `n`, such that `c >= n`.
 * The nearest power of 2 is calculated by finding the most significant bit that is set to `1`. Then a `1` is shifted into the spot left of that bit. In the case where `n` is a power of 2, to avoid branching, the `1` is shifted one time less, resulting in the same number as `n`.
 * The calculation can be described using the formula:
 
@@ -27,10 +27,10 @@ $$\Huge{p =
 \end{cases}}$$
 <a/>
 
-$$\Huge{1 << (64 - l - p)}$$
+$$\Huge{c = 1 << (64 - l - p)}$$
 
 
-where `l` is the number of leading zeros in the binary representation of `n`
+where `l` is the number of leading zeros in the binary representation of `n` and `c` is the return value
 
 
 ### load_seeds
