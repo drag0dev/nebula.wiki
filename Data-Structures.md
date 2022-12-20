@@ -15,6 +15,7 @@ The particular implementation of the function requires the length of the bit arr
 ***
 
 The initial size `m` of the bit array is determined using the formula:
+$$\large{\left \lfloor \right \rceil \text{- nearest integer}}$$
 $$\large{\text{$n$ - number of expected elements}}$$
 $$\large{\text{$p$ - acceptable probability of false-positives}}$$
 $$\Huge{m = -\left \lfloor {\frac{n\ln{p}}{(\ln{2})^2}\}\right \rceil}$$
